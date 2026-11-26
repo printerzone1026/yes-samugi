@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://printerzone1026.github.io/yes-samugi/sitemap.xml
