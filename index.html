@@ -111,15 +111,73 @@
     </div>
   </section>
 
-  <!-- 블로그 소식: 자리만 만들어 둠. 다음에 블로그 글을 연결할 곳 -->
+  <!-- 블로그 소식: scripts/fetch-blog.mjs 가 BLOG:START~BLOG:END 사이를 네이버 블로그 최근 글 6개로 채움 -->
   <section class="block" id="news">
     <div class="wrap block-grid">
       <header>
         <h2>블로그 소식</h2>
-        <p class="block-lead">블로그에 올린 새 글이 들어갈 자리예요.</p>
+        <p class="block-lead">네이버 블로그에 올린 최근 글이에요. 누르면 새 창에서 열려요.</p>
+        <a class="news-all" href="https://blog.naver.com/yessamugi" target="_blank" rel="noopener">블로그 전체 보기</a>
       </header>
-      <div class="slot" data-slot="blog-posts">
-        <p>아직 연결된 글이 없어요.</p>
+      <div class="news" data-slot="blog-posts">
+      <!-- BLOG:START -->
+      <ul class="news-list">
+        <li>
+          <a class="news-item" href="https://blog.naver.com/yessamugi/224491137545" target="_blank" rel="noopener">
+            <span class="news-thumb"><img src="images/blog/224491137545.jpg" alt="" loading="lazy" width="400" height="250"></span>
+            <span class="news-text">
+              <span class="news-title">양주 복합기 렌탈, 우리 사무실에 맞는 복합기 고르는 법 3가지 기준</span>
+              <time datetime="2026-11-25">2026.11.25</time>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="news-item" href="https://blog.naver.com/yessamugi/224488546680" target="_blank" rel="noopener">
+            <span class="news-thumb"><img src="images/blog/224488546680.jpg" alt="" loading="lazy" width="400" height="250"></span>
+            <span class="news-text">
+              <span class="news-title">의정부 컬러복사기 렌탈, 신도리코 D450 사용 상태와 출력 품질 점검 후기</span>
+              <time datetime="2026-11-23">2026.11.23</time>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="news-item" href="https://blog.naver.com/yessamugi/224484930200" target="_blank" rel="noopener">
+            <span class="news-thumb"><img src="images/blog/224484930200.jpg" alt="" loading="lazy" width="400" height="250"></span>
+            <span class="news-text">
+              <span class="news-title">포천 복합기 렌탈  가구 제조업체 사무실 복합기 기본점검 후기</span>
+              <time datetime="2026-11-20">2026.11.20</time>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="news-item" href="https://blog.naver.com/yessamugi/224483314323" target="_blank" rel="noopener">
+            <span class="news-thumb"><img src="images/blog/224483314323.jpg" alt="" loading="lazy" width="400" height="250"></span>
+            <span class="news-text">
+              <span class="news-title">양주 프린터 복합기 렌탈｜캐논 GX7092 / 도서관 정기관리</span>
+              <time datetime="2026-11-19">2026.11.19</time>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="news-item" href="https://blog.naver.com/yessamugi/224482234558" target="_blank" rel="noopener">
+            <span class="news-thumb"><img src="images/blog/224482234558.jpg" alt="" loading="lazy" width="400" height="250"></span>
+            <span class="news-text">
+              <span class="news-title">리코 IM C2000 동두천 컬러복사기 렌탈 설치, 놓을 자리와 점검 기준</span>
+              <time datetime="2026-11-18">2026.11.18</time>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="news-item" href="https://blog.naver.com/yessamugi/224479206155" target="_blank" rel="noopener">
+            <span class="news-thumb"><img src="images/blog/224479206155.jpg" alt="" loading="lazy" width="400" height="250"></span>
+            <span class="news-text">
+              <span class="news-title">양주 사무실 양주복합기임대 WF-C5790 점검하고 온 이야기</span>
+              <time datetime="2026-11-16">2026.11.16</time>
+            </span>
+          </a>
+        </li>
+      </ul>
+      <!-- BLOG:END -->
       </div>
     </div>
   </section>
